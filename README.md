@@ -25,13 +25,13 @@ Clique no arquivo do seu sistema. Os links abaixo apontam sempre para a **versã
 
 | Sistema | Arquivo | Observação |
 | --- | --- | --- |
-| **Windows** | [`BomberCity-Setup-1.3.4.exe`](https://github.com/lucasvieceli/bombstats-releases/releases/download/v1.3.4/BomberCity-Setup-1.3.4.exe) | Instalador (NSIS) |
-| **macOS (Apple Silicon — M1/M2/M3)** | [`BomberCity-1.3.4-arm64.dmg`](https://github.com/lucasvieceli/bombstats-releases/releases/download/v1.3.4/BomberCity-1.3.4-arm64.dmg) | Macs novos |
-| **macOS (Intel)** | [`BomberCity-1.3.4.dmg`](https://github.com/lucasvieceli/bombstats-releases/releases/download/v1.3.4/BomberCity-1.3.4.dmg) | Macs antigos |
-| **Linux** | [`BomberCity-1.3.4.AppImage`](https://github.com/lucasvieceli/bombstats-releases/releases/download/v1.3.4/BomberCity-1.3.4.AppImage) | Roda em qualquer distro |
-| **Linux (Debian/Ubuntu)** | [`bombstats_1.3.4_amd64.deb`](https://github.com/lucasvieceli/bombstats-releases/releases/download/v1.3.4/bombstats_1.3.4_amd64.deb) | `sudo dpkg -i …` |
-| **Servidor/VPS (Linux x64)** | [`bombercity-server-linux-x64`](https://github.com/lucasvieceli/bombstats-releases/releases/download/v1.3.4/bombercity-server-linux-x64) | Terminal, sem tela — painel no navegador |
-| **Servidor/VPS (Linux ARM64)** | [`bombercity-server-linux-arm64`](https://github.com/lucasvieceli/bombstats-releases/releases/download/v1.3.4/bombercity-server-linux-arm64) | Terminal, sem tela — painel no navegador |
+| **Windows** | [`BomberCity-Setup-1.3.5.exe`](https://github.com/lucasvieceli/bombstats-releases/releases/download/v1.3.5/BomberCity-Setup-1.3.5.exe) | Instalador (NSIS) |
+| **macOS (Apple Silicon — M1/M2/M3)** | [`BomberCity-1.3.5-arm64.dmg`](https://github.com/lucasvieceli/bombstats-releases/releases/download/v1.3.5/BomberCity-1.3.5-arm64.dmg) | Macs novos |
+| **macOS (Intel)** | [`BomberCity-1.3.5.dmg`](https://github.com/lucasvieceli/bombstats-releases/releases/download/v1.3.5/BomberCity-1.3.5.dmg) | Macs antigos |
+| **Linux** | [`BomberCity-1.3.5.AppImage`](https://github.com/lucasvieceli/bombstats-releases/releases/download/v1.3.5/BomberCity-1.3.5.AppImage) | Roda em qualquer distro |
+| **Linux (Debian/Ubuntu)** | [`bombstats_1.3.5_amd64.deb`](https://github.com/lucasvieceli/bombstats-releases/releases/download/v1.3.5/bombstats_1.3.5_amd64.deb) | `sudo dpkg -i …` |
+| **Servidor/VPS (Linux x64)** | [`bombercity-server-linux-x64`](https://github.com/lucasvieceli/bombstats-releases/releases/download/v1.3.5/bombercity-server-linux-x64) | Terminal, sem tela — painel no navegador |
+| **Servidor/VPS (Linux ARM64)** | [`bombercity-server-linux-arm64`](https://github.com/lucasvieceli/bombstats-releases/releases/download/v1.3.5/bombercity-server-linux-arm64) | Terminal, sem tela — painel no navegador |
 
 <!-- DOWNLOADS:END -->
 
